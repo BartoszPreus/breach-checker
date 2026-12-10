@@ -1,6 +1,8 @@
-# Weryfikacja w CI: backend i frontend z obrazów pobranych z rejestru
+# Weryfikacja w CI: backend, frontend i log z obrazów pobranych z rejestru
 services:
   backend:
     image: ${BACKEND_IMAGE}
   frontend:
     image: ${FRONTEND_IMAGE}
+  log:
+    image: ${LOG_IMAGE}
